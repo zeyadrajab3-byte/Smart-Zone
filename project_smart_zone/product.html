@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل المنتج</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="product-details">
+        <img id="product-image" src="" alt="">
+        <h2 id="product-name"></h2>
+        <p id="product-price"></p>
+    </div>
+
+<script>
+// جلب بيانات المنتج من localStorage
+document.getElementById("product-name").innerText = localStorage.getItem("productName");
+document.getElementById("product-price").innerText = localStorage.getItem("productPrice");
+document.getElementById("product-image").src = localStorage.getItem("productImage");
+</script>
+
+</body>
+</html>
+
